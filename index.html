@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareFlow UX - Beira de Leito</title>
+    <!-- Caminho relativo ajustado para o CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="tablet-container">
+        <!-- Cabeçalho do Paciente -->
+        <header class="patient-header">
+            <div class="patient-info">
+                <h1 id="paciente-nome">Carregando...</h1>
+                <p>RG: <span id="paciente-rg">00.000.000</span> | DN: <span id="paciente-dn">00/00/0000</span></p>
+            </div>
+        </header>
+
+        <!-- Alerta Crítico de Alergia -->
+        <div class="alert-banner" id="alerta-alergia">
+            ⚠️ ALERTA: ALERGIA A PENICILINA E DERIVADOS
+        </div>
+
+        <!-- Sinais Vitais -->
+        <section class="vitals-section">
+            <h2>Sinais Vitais</h2>
+            <div class="vitals-grid">
+                <div class="vital-card"><strong>PA:</strong> 120 x 80 mmHg</div>
+                <div class="vital-card"><strong>FC:</strong> 85 bpm</div>
+                <div class="vital-card"><strong>T°:</strong> 36.8 °C</div>
+                <div class="vital-card"><strong>SpO2:</strong> 98%</div>
+            </div>
+        </section>
+
+        <!-- Medicação do Horário -->
+        <section class="medication-section">
+            <h2>Medicação do Horário</h2>
+            <div class="medication-card">
+                <div class="medication-details">
+                    <h3 id="med-nome">Carregando medicação...</h3>
+                    <p>Via: <span id="med-via">-</span> | Status: <span id="med-status" class="status-pendente">-</span></p>
+                </div>
+                <button id="btn-confirmar" class="btn-primary">CONFIRMAR ADMINISTRAÇÃO</button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Caminhos relativos ajustados para os Scripts Modulares -->
+    <script src="./js/api.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>
