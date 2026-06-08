@@ -1,0 +1,30 @@
+﻿Documento com a Descrição dos 5 Cenários de Teste
+Cenário 1: Carregamento Inicial dos Dados do Paciente
+* Objetivo: Garantir que o nome e as informações do paciente carregam corretamente na tela na primeira inicialização.
+* Passos: 1. Acessar a página inicial do sistema (index.html).
+2. Verificar se o texto "Carregando..." sumiu da tela.
+* Resultado Esperado: O cabeçalho deve exibir o nome "MARIA SILVA PEREIRA".
+Cenário 2: Exibição Visível do Alerta Crítico de Alergia
+   * Objetivo: Validar se o banner de alerta de alergia está visível e destacado para evitar erro assistencial.
+   * Passos:
+   1. Acessar a página do paciente.
+   2. Localizar o elemento de alerta na tela.
+   * Resultado Esperado: O banner com o texto "ALERTA: ALERGIA A PENICILINA E DERIVADOS" deve estar perfeitamente visível na cor vermelha de destaque.
+Cenário 3: Exibição dos Sinais Vitais do Paciente
+   * Objetivo: Garantir que os dados de triagem clínica (PA, FC, T° e SpO2) estão sendo renderizados.
+   * Passos:
+   1. Acessar a página principal.
+   2. Verificar a seção de Sinais Vitais.
+   * Resultado Esperado: A tela deve exibir os valores correspondentes, como a Pressão Arterial em "120 x 80 mmHg".
+Cenário 4: Fluxo de Confirmação de Medicação do Horário
+   * Objetivo: Validar o fluxo de clique único para registrar a administração do medicamento com sucesso.
+   * Passos:
+   1. Localizar a seção "Medicação do Horário".
+   2. Clicar no botão "CONFIRMAR ADMINISTRAÇÃO".
+   * Resultado Esperado: O status da medicação deve mudar instantaneamente de "Pendente" para "Executado".
+Cenário 5: Bloqueio contra Cliques Duplos no Botão
+   * Objetivo: Evitar que o enfermeiro clique duas vezes seguidas por ansiedade, duplicando o registro no banco de dados.
+   * Passos:
+   1. Clicar no botão "CONFIRMAR ADMINISTRAÇÃO".
+   2. Tentar clicar novamente imediatamente depois.
+   * Resultado Esperado: O botão deve ser desativado (disabled) e exibir o texto "PROCESSANDO..." para travar novos cliques até o término da requisição.
